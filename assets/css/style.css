@@ -586,3 +586,13 @@ textarea{ min-height: 110px; resize: vertical; }
         grid-column: auto;
     }
 }
+/* Notice poster (겨울 특강) */
+.notice__poster{ margin: 0 auto; max-width: 640px; text-align: center; }
+.notice__poster img{
+  display: block; width: 100%; height: auto;
+  border-radius: var(--radius); box-shadow: var(--shadow);
+}
+.notice__actions{
+  display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;
+  margin-top: 16px;
+}
